@@ -4,3 +4,4 @@
 - 2026-01-15: update license headers
 - 2026-01-15: add security notes
 - 2026-01-15: add opensea metadata fields
+- 2026-01-19: update README with setup instructions
