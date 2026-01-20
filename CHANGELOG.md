@@ -7,3 +7,4 @@
 - 2026-01-19: update README with setup instructions
 - 2026-01-19: add initial project scaffold
 - 2026-01-20: add batch mint support
+- 2026-01-20: wire up wallet connect
