@@ -10,3 +10,4 @@
 - 2026-01-20: wire up wallet connect
 - 2026-02-07: add opensea metadata fields
 - 2026-02-07: add collection config
+- 2026-02-07: fix royalty calculation
