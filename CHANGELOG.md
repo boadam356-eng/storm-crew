@@ -9,3 +9,4 @@
 - 2026-01-20: add batch mint support
 - 2026-01-20: wire up wallet connect
 - 2026-02-07: add opensea metadata fields
+- 2026-02-07: add collection config
