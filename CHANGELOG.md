@@ -12,3 +12,4 @@
 - 2026-02-07: add collection config
 - 2026-02-07: fix royalty calculation
 - 2026-02-09: add metadata generation script
+- 2026-02-09: add events for tracking
