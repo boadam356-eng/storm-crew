@@ -11,3 +11,4 @@
 - 2026-02-07: add opensea metadata fields
 - 2026-02-07: add collection config
 - 2026-02-07: fix royalty calculation
+- 2026-02-09: add metadata generation script
