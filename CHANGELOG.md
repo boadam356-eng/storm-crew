@@ -15,3 +15,4 @@
 - 2026-02-09: add events for tracking
 - 2026-02-09: update contract compiler
 - 2026-02-10: fix royalty calculation
+- 2026-02-10: fix nonce handling in mint
