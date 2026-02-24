@@ -17,3 +17,4 @@
 - 2026-02-10: fix royalty calculation
 - 2026-02-10: fix nonce handling in mint
 - 2026-02-22: add .env.example
+- 2026-02-24: add security notes
