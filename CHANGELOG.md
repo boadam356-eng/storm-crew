@@ -20,3 +20,4 @@
 - 2026-02-24: add security notes
 - 2026-02-24: add pinata upload helper
 - 2026-02-28: add collection config
+- 2026-02-28: add collection config
