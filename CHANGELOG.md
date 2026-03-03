@@ -23,3 +23,4 @@
 - 2026-02-28: add collection config
 - 2026-03-03: add .env.example
 - 2026-03-03: add pinata upload helper
+- 2026-03-03: add metadata generation script
