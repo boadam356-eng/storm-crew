@@ -24,3 +24,4 @@
 - 2026-03-03: add .env.example
 - 2026-03-03: add pinata upload helper
 - 2026-03-03: add metadata generation script
+- 2026-03-04: add opensea metadata fields
