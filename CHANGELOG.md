@@ -29,3 +29,4 @@
 - 2026-03-04: add metadata generation script
 - 2026-03-06: add security notes
 - 2026-03-06: add security notes
+- 2026-03-06: add security notes
