@@ -30,3 +30,4 @@
 - 2026-03-06: add security notes
 - 2026-03-06: add security notes
 - 2026-03-06: add security notes
+- 2026-03-09: fix nonce handling in mint
