@@ -33,3 +33,4 @@
 - 2026-03-09: fix nonce handling in mint
 - 2026-03-12: improve error handling in deploy script
 - 2026-03-14: fix royalty calculation
+- 2026-03-17: add collection config
