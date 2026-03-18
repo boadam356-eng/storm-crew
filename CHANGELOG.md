@@ -35,3 +35,4 @@
 - 2026-03-14: fix royalty calculation
 - 2026-03-17: add collection config
 - 2026-03-18: wire up wallet connect
+- 2026-03-18: improve error handling in deploy script
