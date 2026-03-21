@@ -38,3 +38,4 @@
 - 2026-03-18: improve error handling in deploy script
 - 2026-03-19: fix mint logic edge case
 - 2026-03-19: add .env.example
+- 2026-03-21: update contract compiler
