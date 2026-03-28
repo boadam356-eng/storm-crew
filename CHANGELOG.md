@@ -40,3 +40,4 @@
 - 2026-03-19: add .env.example
 - 2026-03-21: update contract compiler
 - 2026-03-22: fix mint logic edge case
+- 2026-03-28: add opensea metadata fields
