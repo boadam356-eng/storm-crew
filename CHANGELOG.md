@@ -43,3 +43,4 @@
 - 2026-03-28: add opensea metadata fields
 - 2026-03-28: refactor contract for gas efficiency
 - 2026-03-29: add collection config
+- 2026-03-29: add opensea metadata fields
