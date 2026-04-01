@@ -46,3 +46,4 @@
 - 2026-03-29: add opensea metadata fields
 - 2026-03-29: add whitelist merkle verification
 - 2026-04-01: add whitelist merkle verification
+- 2026-04-01: add collection config
