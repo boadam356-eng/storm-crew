@@ -47,3 +47,4 @@
 - 2026-03-29: add whitelist merkle verification
 - 2026-04-01: add whitelist merkle verification
 - 2026-04-01: add collection config
+- 2026-04-04: add .env.example
