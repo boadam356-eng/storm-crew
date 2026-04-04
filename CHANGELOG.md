@@ -49,3 +49,4 @@
 - 2026-04-01: add collection config
 - 2026-04-04: add .env.example
 - 2026-04-04: add frontend skeleton
+- 2026-04-04: add batch mint support
